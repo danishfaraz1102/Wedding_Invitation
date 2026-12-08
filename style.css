@@ -35,7 +35,7 @@ main { position: relative; z-index: 1; }
 .curtain-screen { min-height: 100svh; position: relative; display: grid; place-items: center; overflow: hidden; background: #25030c; isolation: isolate; }
 .curtain-screen::before { content:""; position:absolute; inset:0; z-index:-1; background: radial-gradient(ellipse at center, #5a1126 0%, #2b030d 68%); }
 .curtain { position:absolute; z-index:2; top:0; bottom:0; width:51%; overflow:hidden;
-  background:radial-gradient(ellipse at 50% 42%,rgba(119,30,57,.5),transparent 67%),
+  background:radial-gradient(ellipse at 50% 42%,rgba(119,30,57,.5),A 67%),
     linear-gradient(90deg,#26030c 0%,#4b0b20 24%,#64142c 50%,#4b0b20 76%,#26030c 100%);
   box-shadow:inset 0 0 75px #120107, 0 0 40px #100106;
   transition:transform 1.8s cubic-bezier(.76,0,.18,1), opacity 1.45s ease; will-change:transform; }
@@ -95,11 +95,11 @@ main { position: relative; z-index: 1; }
 .countdown-caption { font-size:14px; color:#bda789; letter-spacing:.5px; }
 .events-section { padding:85px 0; }
 .section-heading { text-align:center; margin-bottom:42px; }
-.event-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.event-grid { display:grid; grid-template-columns:1fr; gap:24px; }
 .event-card { position:relative; text-align:center; padding:30px clamp(18px,3vw,38px) 35px; overflow:hidden; border:1px solid #c6a05a8a; background:linear-gradient(155deg,rgba(96,20,42,.78),rgba(32,3,12,.92)); box-shadow:0 18px 55px #0002; }
 .event-card::before { content:""; position:absolute; inset:8px; border:1px solid #c6a05a2c; pointer-events:none; }
 .event-card::after { content:"✦"; position:absolute; top:40%; left:50%; transform:translate(-50%,-50%); font-size:190px; color:#d8b56d08; pointer-events:none; }
-.barat-card { background:linear-gradient(155deg,rgba(72,8,27,.95),rgba(35,3,13,.96)); }
+.barat-card { background:linear-gradient(155deg,rgba(72,8,27,.95),rgba(35,3,13,.96)); container-type:inline-size; }
 .event-topline { display:flex; justify-content:space-between; gap:8px; color:#d2b36d; font:9px Arial,sans-serif; letter-spacing:1.5px; position:relative; z-index:1; }
 .event-star { font-size:15px; }
 .event-symbol { font-size:36px; color:var(--gold); margin:20px 0 5px; }
@@ -116,15 +116,31 @@ main { position: relative; z-index: 1; }
 .event-detail strong, .event-detail span { display:block; font-size:16px; color:#f2e2ca; line-height:1.45; }
 .event-detail div > strong + strong { margin-top:4px; }
 .event-detail div > span { color:#cbb69a; font-size:15px; }
-.looking-forward { position:relative; z-index:1; width:min(100%,340px); margin:24px 0 18px auto; padding:15px 0 2px; border-top:1px solid #c6a05a55; text-align:right; }
-.looking-forward-title { color:var(--gold); font:10px Arial,sans-serif; letter-spacing:2px; text-transform:uppercase; margin:0 0 11px; }
-.looking-forward p:not(.looking-forward-title) { color:#f2e2ca; font-size:16px; line-height:1.45; margin:5px 0; }
-.contact-number { position:relative; z-index:1; display:flex; align-items:center; justify-content:center; gap:10px; margin:17px 0 0; }
-.contact-number span { color:#c5a77b; font:9px Arial,sans-serif; letter-spacing:1.7px; }
-.contact-number a { color:var(--gold-light); font:500 15px var(--serif); text-decoration:none; letter-spacing:.5px; }
-.contact-number a:hover { color:white; }
+.address-number { font-family:Arial,sans-serif; font-size:.9em; font-weight:500; }
+.barat-details-layout { position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:20px; align-items:start; margin-top:22px; padding-top:18px; border-top:1px solid #c6a05a55; text-align:left; }
+.looking-forward { min-width:0; }
+.looking-forward-title { color:var(--gold); font:10px Arial,sans-serif; letter-spacing:2px; line-height:1.6; text-transform:uppercase; margin:0 0 12px; }
+.looking-forward p:not(.looking-forward-title) { color:#f2e2ca; font-size:16px; line-height:1.45; margin:9px 0; }
+.barat-logistics { min-width:0; }
+.barat-logistics { text-align:center; }
+.barat-logistics .event-detail { max-width:none; margin:0 auto 20px; gap:5px; flex-direction:column; align-items:center; text-align:center; }
+.barat-logistics .event-detail small { font-size:10px; }
+.barat-logistics .event-detail strong { font-size:16px; }
+.barat-logistics .event-detail div > span { font-size:15px; }
+.contact-number { position:relative; z-index:1; display:flex; align-items:baseline; justify-content:center; flex-wrap:wrap; gap:8px; margin:17px 0 0; }
+.contact-label { color:#c5a77b; font:9px Arial,sans-serif; letter-spacing:1.7px; }
+.contact-value { color:var(--gold-light); font:500 15px var(--serif); letter-spacing:.5px; }
+.barat-logistics .map-link { display:block; width:max-content; margin:15px auto 0; }
+@container (max-width:480px) {
+  .barat-details-layout { grid-template-columns:1fr; gap:22px; }
+  .looking-forward { padding-bottom:14px; border-bottom:1px solid #c6a05a33; }
+  .barat-logistics .event-detail { margin-left:auto; }
+}
 .map-link { display:inline-block; position:relative; z-index:1; margin-top:15px; color:var(--gold-light); text-decoration:none; font:10px Arial,sans-serif; letter-spacing:1.5px; text-transform:uppercase; border-bottom:1px solid #d9b66d66; padding:0 0 7px; transition:.2s; }
 .map-link:hover { color:white; border-color:white; }
+.mehndi-looking-forward { position:relative; z-index:1; max-width:680px; margin:30px auto 0; padding:22px 12px 0; border-top:1px solid #c6a05a55; text-align:center; }
+.mehndi-looking-forward .eyebrow { margin:0 0 10px; }
+.mehndi-looking-forward p:last-child { color:#f2e2ca; font-size:clamp(17px,2.5vw,21px); line-height:1.55; margin:0; }
 .closing-section { padding:75px 0 45px; border-top:1px solid #c8a15b38; text-align:center; }
 .closing-ornament { font-size:22px; margin-bottom:25px; }
 .closing-message { color:#e0cbb0; font-size:19px; line-height:1.7; max-width:620px; margin:20px auto; }
