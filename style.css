@@ -116,6 +116,13 @@ main { position: relative; z-index: 1; }
 .event-detail strong, .event-detail span { display:block; font-size:16px; color:#f2e2ca; line-height:1.45; }
 .event-detail div > strong + strong { margin-top:4px; }
 .event-detail div > span { color:#cbb69a; font-size:15px; }
+.looking-forward { position:relative; z-index:1; width:min(100%,340px); margin:24px 0 18px auto; padding:15px 0 2px; border-top:1px solid #c6a05a55; text-align:right; }
+.looking-forward-title { color:var(--gold); font:10px Arial,sans-serif; letter-spacing:2px; text-transform:uppercase; margin:0 0 11px; }
+.looking-forward p:not(.looking-forward-title) { color:#f2e2ca; font-size:16px; line-height:1.45; margin:5px 0; }
+.contact-number { position:relative; z-index:1; display:flex; align-items:center; justify-content:center; gap:10px; margin:17px 0 0; }
+.contact-number span { color:#c5a77b; font:9px Arial,sans-serif; letter-spacing:1.7px; }
+.contact-number a { color:var(--gold-light); font:500 15px var(--serif); text-decoration:none; letter-spacing:.5px; }
+.contact-number a:hover { color:white; }
 .map-link { display:inline-block; position:relative; z-index:1; margin-top:15px; color:var(--gold-light); text-decoration:none; font:10px Arial,sans-serif; letter-spacing:1.5px; text-transform:uppercase; border-bottom:1px solid #d9b66d66; padding:0 0 7px; transition:.2s; }
 .map-link:hover { color:white; border-color:white; }
 .closing-section { padding:75px 0 45px; border-top:1px solid #c8a15b38; text-align:center; }
