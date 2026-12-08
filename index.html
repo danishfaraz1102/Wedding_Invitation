@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3b0715">
+  <title>Mahnoor Fatima & Muhammad Hassan | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music" title="Toggle music">
+    <span class="music-icon">♫</span><span id="musicLabel">Play music</span>
+  </button>
+  <audio id="weddingMusic" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <section class="curtain-screen" id="curtainScreen" aria-label="Open wedding invitation">
+      <div class="curtain curtain-left"></div>
+      <div class="curtain curtain-right"></div>
+      <div class="curtain-rod"></div>
+      <div class="curtain-content">
+        <div class="mini-ornament">✦ ❧ ✦</div>
+        <p class="bismillah urdu" lang="ar" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+        <div class="gold-line"></div>
+        <p class="inshallah urdu" lang="ur" dir="rtl">ان شاء اللہ</p>
+        <p class="curtain-kicker">A celebration of love, family & forever</p>
+        <button class="open-button" id="openInvitation">
+          <span>Open Invitation</span><span class="button-arrow">✧</span>
+        </button>
+        <p class="tap-note">Tap to unveil the celebration</p>
+      </div>
+      <div class="curtain-bottom-ornament">❧</div>
+    </section>
+
+    <section class="invitation hidden" id="invitation">
+      <header class="hero reveal">
+        <div class="hero-frame">
+          <p class="eyebrow">WITH THE BLESSINGS OF ALLAH ALMIGHTY</p>
+          <div class="flourish">✦ ───── ❧ ───── ✦</div>
+          <p class="host-line">Together with their families,</p>
+          <p class="host-copy">Mr. &amp; Mrs. <span class="gold-text">Nadeem Raza</span><br>
+            cordially invite you to celebrate the wedding of their beloved daughter</p>
+          <div class="name-block">
+            <h1>Mahnoor <span>Fatima</span></h1>
+            <p class="name-caption">THE BRIDE</p>
+          </div>
+          <div class="ampersand">&amp;</div>
+          <div class="name-block groom-name">
+            <h2>Muhammad Hassan</h2>
+            <p class="name-caption">THE GROOM</p>
+          </div>
+          <div class="flourish bottom-flourish">✦ ───── ❧ ───── ✦</div>
+          <p class="invitation-verse">Two hearts, one beautiful promise, and a lifetime of blessings.</p>
+          <a class="scroll-cue" href="#events">Discover the celebrations <span>↓</span></a>
+        </div>
+        <div class="corner corner-tl"></div><div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div><div class="corner corner-br"></div>
+      </header>
+
+      <section class="countdown-section reveal" aria-label="Countdown to the celebrations">
+        <p class="eyebrow">THE COUNTDOWN BEGINS</p>
+        <h2>Until the celebrations</h2>
+        <p class="section-subtitle">A little closer to a day filled with love, laughter and duas.</p>
+        <div class="countdown" id="countdown">
+          <div class="time-unit"><strong id="days">--</strong><span>Days</span></div>
+          <div class="time-unit"><strong id="hours">--</strong><span>Hours</span></div>
+          <div class="time-unit"><strong id="minutes">--</strong><span>Minutes</span></div>
+          <div class="time-unit"><strong id="seconds">--</strong><span>Seconds</span></div>
+        </div>
+        <p class="countdown-caption" id="countdownCaption">Counting down to Mehndi · 18 December 2026</p>
+      </section>
+
+      <section class="events-section" id="events">
+        <div class="section-heading reveal">
+          <p class="eyebrow">SAVE THE DATES</p>
+          <h2>Two days. One beautiful beginning.</h2>
+          <p class="section-subtitle">Your presence will make our happiness complete.</p>
+        </div>
+        <div class="event-grid">
+          <article class="event-card mehndi-card reveal">
+            <div class="event-topline"><span>THE FIRST CELEBRATION</span><span class="event-star">✦</span></div>
+            <div class="event-symbol">❧</div>
+            <p class="event-month">DECEMBER</p>
+            <div class="event-date">18</div>
+            <p class="event-weekday">FRIDAY · 2026</p>
+            <div class="event-divider"><span>✦</span></div>
+            <h3>Mehndi</h3>
+            <p class="event-description">An evening of colour, music, laughter and cherished family traditions.</p>
+            <div class="event-detail"><span class="detail-icon">◷</span><div><small>TIME</small><strong>6:00 PM onwards</strong></div></div>
+            <div class="event-detail"><span class="detail-icon">⌖</span><div><small>VENUE</small><strong>Taj Marriage Hall</strong><span><span class="address-number">1</span> Chak Road, near Crown City, Okara</span></div></div>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Taj+Marriage+Hall+1+Chak+Road+near+Crown+City+Okara" target="_blank" rel="noopener">Find the venue ↗</a>
+            <div class="mehndi-looking-forward">
+              <p class="eyebrow">LOOKING FORWARD</p>
+              <p>We look forward to celebrating this joyful evening with all our beloved cousins and sisters.</p>
+            </div>
+          </article>
+
+          <article class="event-card barat-card reveal">
+            <div class="event-topline"><span>THE WEDDING DAY</span><span class="event-star">✦</span></div>
+            <div class="event-symbol">❦</div>
+            <p class="event-month">DECEMBER</p>
+            <div class="event-date">19</div>
+            <p class="event-weekday">SATURDAY · 2026</p>
+            <div class="event-divider"><span>✦</span></div>
+            <h3>Barat</h3>
+            <p class="event-description">A blessed union, a joyful gathering, and the beginning of forever.</p>
+            <div class="barat-details-layout">
+              <div class="looking-forward">
+                <p class="looking-forward-title">Looking Forward</p>
+                <p>Mr. &amp; Mrs. Naeem Murtaza</p>
+                <p>Mr. &amp; Mrs. Faraz Ahmad</p>
+                <p>Mr. &amp; Mrs. Muhammad Bilal</p>
+              </div>
+              <div class="barat-logistics">
+                <div class="event-detail"><span class="detail-icon">◷</span><div><small>EVENT TIMINGS</small><strong>6:00 PM · Guest arrival</strong><strong>8:00 PM · Nikah</strong><strong>10:00 PM · Rukhsati</strong></div></div>
+                <div class="event-detail"><span class="detail-icon">⌖</span><div><small>VENUE</small><strong>Taj Marriage Hall</strong><span><span class="address-number">1</span> Chak Road, near Crown City, Okara</span></div></div>
+                <p class="contact-number"><span class="contact-label">CONTACT</span><span class="contact-value">03217085051</span></p>
+                <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Taj+Marriage+Hall+1+Chak+Road+near+Crown+City+Okara" target="_blank" rel="noopener">Find the venue ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing-section reveal">
+        <div class="closing-ornament">✦ ❧ ✦</div>
+        <p class="eyebrow">WITH LOVE &amp; WARMEST WISHES</p>
+        <h2>Let us make memories together</h2>
+        <p class="closing-message">Your presence, prayers and blessings will mean the world to us as we celebrate this precious new chapter.</p>
+        <div class="closing-rule"></div>
+        <p class="sisters-message">Looking forward to celebrating these beautiful moments with all our beloved sisters and cousins.</p>
+        <p class="closing-signoff">With love, joy &amp; duas</p>
+        <p class="closing-names">Mahnoor &amp; Family</p>
+        <p class="footer-blessing urdu" lang="ur" dir="rtl">اللہ آپ کو جزائے خیر دے</p>
+        <p class="footer-note">MADE WITH LOVE · DECEMBER 2026</p>
+      </section>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
