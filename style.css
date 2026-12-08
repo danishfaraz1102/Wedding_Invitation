@@ -35,7 +35,7 @@ main { position: relative; z-index: 1; }
 .curtain-screen { min-height: 100svh; position: relative; display: grid; place-items: center; overflow: hidden; background: #25030c; isolation: isolate; }
 .curtain-screen::before { content:""; position:absolute; inset:0; z-index:-1; background: radial-gradient(ellipse at center, #5a1126 0%, #2b030d 68%); }
 .curtain { position:absolute; z-index:2; top:0; bottom:0; width:51%; overflow:hidden;
-  background:radial-gradient(ellipse at 50% 42%,rgba(119,30,57,.5),A 67%),
+  background:radial-gradient(ellipse at 50% 42%,rgba(119,30,57,.5),transparent 67%),
     linear-gradient(90deg,#26030c 0%,#4b0b20 24%,#64142c 50%,#4b0b20 76%,#26030c 100%);
   box-shadow:inset 0 0 75px #120107, 0 0 40px #100106;
   transition:transform 1.8s cubic-bezier(.76,0,.18,1), opacity 1.45s ease; will-change:transform; }
@@ -116,7 +116,7 @@ main { position: relative; z-index: 1; }
 .event-detail strong, .event-detail span { display:block; font-size:16px; color:#f2e2ca; line-height:1.45; }
 .event-detail div > strong + strong { margin-top:4px; }
 .event-detail div > span { color:#cbb69a; font-size:15px; }
-.address-number { font-family:Arial,sans-serif; font-size:.9em; font-weight:500; }
+.event-detail span.address-number { display:inline; font-family:Arial,sans-serif; font-size:.9em; font-weight:500; }
 .barat-details-layout { position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:20px; align-items:start; margin-top:22px; padding-top:18px; border-top:1px solid #c6a05a55; text-align:left; }
 .looking-forward { min-width:0; }
 .looking-forward-title { color:var(--gold); font:10px Arial,sans-serif; letter-spacing:2px; line-height:1.6; text-transform:uppercase; margin:0 0 12px; }
